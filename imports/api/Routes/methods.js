@@ -3,7 +3,9 @@ import { Match } from 'meteor/check';
 import { check } from 'meteor/check';
 import Routes from './Routes';
 import rateLimit from '../../modules/rate-limit';
+import { createRequire } from 'module';
 
+const require = createRequire(import.meta.url);
 Meteor.methods({
   'routes.insert': function routesInsert(route) {
     check(route, {

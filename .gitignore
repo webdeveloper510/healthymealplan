@@ -5,3 +5,4 @@ settings-production.json
 data
 run-prod.bat
 .idea
+config.bat
